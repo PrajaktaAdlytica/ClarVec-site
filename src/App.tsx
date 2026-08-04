@@ -4,7 +4,9 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import {
   Activity,
   ArrowRight,
+  ArrowUpRight,
   Building2,
+  CalendarDays,
   CheckCircle2,
   ChevronDown,
   ChevronLeft,
@@ -20,6 +22,7 @@ import {
   Menu,
   MessageCircle,
   Network,
+  Newspaper,
   PlugZap,
   Search,
   Server,
@@ -374,11 +377,32 @@ function App() {
     productSlug === 'intel' || productSlug === 'assets' || productSlug === 'tasks' ? productSlug : null;
   const isSignInPage = path === '/sign-in';
   const isDemoPage = path === '/request-demo';
+  const isFundingPage = path === '/news/funding-announcement';
   const [activeProduct, setActiveProduct] = useState<ProductKey>('intel');
   const [menuOpen, setMenuOpen] = useState(false);
   const [activeTestimonial, setActiveTestimonial] = useState(0);
   const [submitted, setSubmitted] = useState(false);
   const product = products[activeProduct];
+
+  useLayoutEffect(() => {
+    const title = isFundingPage
+      ? 'ClarVec secures $600K in funding from Dlabs | ClarVec'
+      : 'ClarVec | Threat intelligence made clear';
+    const description = isFundingPage
+      ? 'ClarVec has secured $600K in funding from Dlabs. Announcement dated Nov 7, 2025.'
+      : 'ClarVec turns noisy threat intelligence into clear asset context and prioritized security actions for EU security teams and MSSPs.';
+
+    document.title = title;
+    document.querySelector('meta[name="description"]')?.setAttribute('content', description);
+    document.querySelector('meta[property="og:title"]')?.setAttribute('content', title);
+    document.querySelector('meta[property="og:description"]')?.setAttribute('content', description);
+    document
+      .querySelector('link[rel="canonical"]')
+      ?.setAttribute(
+        'href',
+        isFundingPage ? 'https://clarvec.com/news/funding-announcement' : 'https://clarvec.com/',
+      );
+  }, [isFundingPage]);
 
   useLayoutEffect(() => {
     const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -399,15 +423,17 @@ function App() {
         );
       });
 
-      gsap.to('.signal-dot', {
-        x: 18,
-        opacity: 0.35,
-        duration: 1.8,
-        stagger: 0.18,
-        ease: 'sine.inOut',
-        repeat: -1,
-        yoyo: true,
-      });
+      if (document.querySelector('.signal-dot')) {
+        gsap.to('.signal-dot', {
+          x: 18,
+          opacity: 0.35,
+          duration: 1.8,
+          stagger: 0.18,
+          ease: 'sine.inOut',
+          repeat: -1,
+          yoyo: true,
+        });
+      }
 
       gsap.utils.toArray<HTMLElement>('[data-count]').forEach((item) => {
         const target = Number(item.dataset.count || '0');
@@ -439,6 +465,7 @@ function App() {
       ['Use cases', '/#use-cases'],
       ['Integrations', '/#integrations'],
       ['Pricing', '/#pricing'],
+      ['News', '/news/funding-announcement'],
       ['Contact', '/request-demo'],
     ],
     [],
@@ -512,6 +539,8 @@ function App() {
           <SignInPage />
         ) : isDemoPage ? (
           <RequestDemoPage submitted={submitted} setSubmitted={setSubmitted} />
+        ) : isFundingPage ? (
+          <FundingAnnouncementPage />
         ) : (
           <>
         <section id="top" className="hero section-band">
@@ -805,6 +834,42 @@ function App() {
           </div>
         </section>
 
+        <section className="funding-announcement section-band reveal" aria-labelledby="funding-title">
+          <div className="container funding-announcement-grid">
+            <div className="funding-amount" aria-label="$600K in funding">
+              <span>Backed by Dlabs</span>
+              <strong>$600K</strong>
+              <small>in funding</small>
+            </div>
+            <div className="funding-copy">
+              <div className="funding-meta">
+                <span className="eyebrow">Funding announcement</span>
+                <time dateTime="2025-11-07">Nov 7, 2025</time>
+              </div>
+              <h2 id="funding-title">
+                <a href="/news/funding-announcement">ClarVec secures $600K in funding from Dlabs.</a>
+              </h2>
+              <p>
+                ClarVec is part of Dlabs’ global portfolio of companies building threat intelligence for
+                complex operating environments.
+              </p>
+              <div className="funding-actions">
+                <a
+                  className="button"
+                  href="https://d-labs-site.vercel.app/companies"
+                  target="_blank"
+                  rel="noreferrer noopener"
+                >
+                  View Dlabs portfolio <ArrowUpRight size={18} />
+                </a>
+                <a className="text-link" href="/news/funding-announcement">
+                  Read announcement <ArrowRight size={17} />
+                </a>
+              </div>
+            </div>
+          </div>
+        </section>
+
         <section id="contact" className="contact dark-band">
           <div className="container contact-grid">
             <div className="reveal">
@@ -874,15 +939,54 @@ function App() {
 
       {!isSignInPage && (
         <footer className="site-footer">
+          <div className="container footer-credibility" aria-label="ClarVec funding and company profiles">
+            <div>
+              <span>Backed by Dlabs</span>
+              <strong>$600K funding</strong>
+            </div>
+            <nav aria-label="Company credibility links">
+              <a
+                href="https://d-labs-site.vercel.app/companies"
+                target="_blank"
+                rel="noreferrer noopener"
+              >
+                Dlabs portfolio <ArrowUpRight size={14} />
+              </a>
+              <a
+                href="https://www.linkedin.com/company/clarvec/"
+                target="_blank"
+                rel="noreferrer noopener"
+              >
+                LinkedIn <ArrowUpRight size={14} />
+              </a>
+              <a
+                href="https://www.crunchbase.com/organization/clarvec"
+                target="_blank"
+                rel="noreferrer noopener"
+              >
+                Crunchbase <ArrowUpRight size={14} />
+              </a>
+            </nav>
+          </div>
           <div className="container footer-grid">
             <div>
               <img src="/brand-assets/clarvec-logo-dark.svg" alt="ClarVec" />
               <p>Threat intelligence made clear, mapped to assets, and turned into action.</p>
               <div className="social-links" aria-label="ClarVec social links">
-                <a href="https://www.linkedin.com/company/clarvec" aria-label="ClarVec on LinkedIn">
+                <a
+                  href="https://www.linkedin.com/company/clarvec/"
+                  target="_blank"
+                  rel="noreferrer noopener"
+                  aria-label="ClarVec on LinkedIn"
+                >
                   <span>in</span>
                 </a>
-                <a href="https://x.com/clarvec" aria-label="ClarVec on X">
+                <a
+                  href="https://x.com/clarvec"
+                  target="_blank"
+                  rel="noreferrer noopener"
+                  aria-label="ClarVec on X"
+                >
                   <span>X</span>
                 </a>
                 <a href="mailto:hello@clarvec.com" aria-label="Email ClarVec">
@@ -903,6 +1007,7 @@ function App() {
               <h3>Company</h3>
               <a href="/#use-cases">Use cases</a>
               <a href="/#pricing">Pricing</a>
+              <a href="/news/funding-announcement">News</a>
               <a href="/request-demo">Request demo</a>
             </div>
             <div>
@@ -914,6 +1019,63 @@ function App() {
         </footer>
       )}
     </>
+  );
+}
+
+function FundingAnnouncementPage() {
+  return (
+    <article className="news-page">
+      <header className="news-hero section-band">
+        <div className="container news-hero-grid">
+          <div className="reveal">
+            <p className="eyebrow">Funding announcement</p>
+            <div className="news-date">
+              <CalendarDays size={17} />
+              <time dateTime="2025-11-07">Nov 7, 2025</time>
+            </div>
+            <h1>ClarVec secures $600K in funding from Dlabs.</h1>
+            <p className="hero-text">
+              ClarVec has secured $600K in funding from Dlabs.
+            </p>
+          </div>
+          <div className="news-proof reveal" aria-label="Funding record">
+            <Newspaper size={28} />
+            <span>Backed by</span>
+            <strong>Dlabs</strong>
+            <b>$600K funding</b>
+          </div>
+        </div>
+      </header>
+
+      <section className="news-body section-band">
+        <div className="container news-body-grid">
+          <aside>
+            <span>Company</span>
+            <strong>ClarVec</strong>
+            <span>Sector</span>
+            <strong>Threat intelligence</strong>
+            <span>Investor</span>
+            <strong>Dlabs</strong>
+            <span>Announcement date</span>
+            <strong>Nov 7, 2025</strong>
+          </aside>
+          <div className="news-article-copy">
+            <p>
+              ClarVec is part of Dlabs’ global portfolio of companies building threat intelligence for
+              complex operating environments.
+            </p>
+            <a
+              className="button"
+              href="https://d-labs-site.vercel.app/companies"
+              target="_blank"
+              rel="noreferrer noopener"
+            >
+              View Dlabs portfolio <ArrowUpRight size={18} />
+            </a>
+          </div>
+        </div>
+      </section>
+    </article>
   );
 }
 

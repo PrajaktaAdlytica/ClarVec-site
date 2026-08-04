@@ -2082,6 +2082,293 @@ blockquote {
   margin-top: auto;
 }
 
+.funding-announcement {
+  position: relative;
+  overflow: hidden;
+  border-top: 1px solid var(--mist-200);
+  border-bottom: 1px solid var(--mist-200);
+  background:
+    linear-gradient(rgba(27, 72, 67, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(27, 72, 67, 0.04) 1px, transparent 1px),
+    linear-gradient(120deg, #f3faf7 0%, #ffffff 54%, #edf8f5 100%);
+  background-size: 48px 48px, 48px 48px, auto;
+}
+
+.funding-announcement-grid {
+  display: grid;
+  grid-template-columns: minmax(250px, 0.68fr) minmax(0, 1.32fr);
+  gap: 72px;
+  align-items: stretch;
+}
+
+.funding-amount {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 380px;
+  border: 1px solid rgba(51, 199, 232, 0.24);
+  border-radius: var(--radius-xl);
+  background: var(--ink-950);
+  color: var(--white);
+  padding: 34px;
+  box-shadow: 0 30px 70px rgba(7, 19, 17, 0.18);
+}
+
+.funding-amount::before {
+  content: "";
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  right: -120px;
+  bottom: -130px;
+  border: 1px solid rgba(51, 199, 232, 0.28);
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 42px rgba(16, 191, 163, 0.06),
+    0 0 0 84px rgba(51, 199, 232, 0.035);
+}
+
+.funding-amount > * {
+  position: relative;
+}
+
+.funding-amount span {
+  color: var(--cyan-400);
+  font-size: 13px;
+  font-weight: 760;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+
+.funding-amount strong {
+  font-size: clamp(68px, 8vw, 112px);
+  font-weight: 580;
+  line-height: 0.88;
+}
+
+.funding-amount small {
+  color: rgba(255, 255, 255, 0.62);
+  font-size: 18px;
+}
+
+.funding-copy {
+  align-self: center;
+  max-width: 720px;
+}
+
+.funding-meta {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 22px;
+}
+
+.funding-meta time {
+  display: inline-flex;
+  align-items: center;
+  min-height: 30px;
+  border-left: 1px solid var(--mist-200);
+  color: var(--slate-600);
+  font-size: 14px;
+  padding-left: 18px;
+}
+
+.funding-copy h2 {
+  margin: 0;
+  max-width: 680px;
+  font-size: 48px;
+  line-height: 1.05;
+}
+
+.funding-copy h2 a {
+  transition: color 180ms ease;
+}
+
+.funding-copy h2 a:hover,
+.funding-copy h2 a:focus-visible {
+  color: var(--signal-600);
+}
+
+.funding-copy > p {
+  max-width: 650px;
+  margin: 26px 0 0;
+  color: var(--slate-600);
+  font-size: 19px;
+  line-height: 1.65;
+}
+
+.funding-actions {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-top: 34px;
+}
+
+.funding-actions .text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--ink-800);
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.funding-actions .text-link:hover,
+.funding-actions .text-link:focus-visible {
+  color: var(--signal-600);
+}
+
+.news-page {
+  background: var(--mist-50);
+}
+
+.news-hero {
+  position: relative;
+  overflow: hidden;
+  padding-top: 188px;
+  border-bottom: 1px solid var(--mist-200);
+  background:
+    linear-gradient(rgba(27, 72, 67, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(27, 72, 67, 0.04) 1px, transparent 1px),
+    radial-gradient(circle at 72% 34%, rgba(51, 199, 232, 0.16), transparent 26%),
+    linear-gradient(130deg, #fbfdfc 0%, #effaf6 52%, #eef8fb 100%);
+  background-size: 48px 48px, 48px 48px, auto, auto;
+}
+
+.news-hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(280px, 0.75fr);
+  gap: 72px;
+  align-items: end;
+}
+
+.news-hero h1 {
+  max-width: 900px;
+  margin: 24px 0;
+  font-size: clamp(58px, 6vw, 88px);
+  line-height: 0.98;
+}
+
+.news-date {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 22px;
+  color: var(--slate-600);
+  font-size: 15px;
+  font-weight: 650;
+}
+
+.news-date svg {
+  color: var(--signal-600);
+}
+
+.news-proof {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  min-height: 330px;
+  border: 1px solid rgba(51, 199, 232, 0.22);
+  border-radius: var(--radius-xl);
+  background: var(--ink-950);
+  color: var(--white);
+  padding: 34px;
+  box-shadow: 0 28px 70px rgba(7, 19, 17, 0.18);
+}
+
+.news-proof::after {
+  content: "";
+  position: absolute;
+  width: 230px;
+  height: 230px;
+  right: -72px;
+  bottom: -86px;
+  border: 1px solid rgba(16, 191, 163, 0.32);
+  border-radius: 50%;
+  box-shadow: 0 0 0 38px rgba(51, 199, 232, 0.05);
+}
+
+.news-proof svg,
+.news-proof span,
+.news-proof strong,
+.news-proof b {
+  position: relative;
+  z-index: 1;
+}
+
+.news-proof svg {
+  color: var(--cyan-400);
+}
+
+.news-proof span {
+  margin-top: auto;
+  color: rgba(255, 255, 255, 0.58);
+  font-size: 14px;
+}
+
+.news-proof strong {
+  margin-top: 6px;
+  font-size: 42px;
+  line-height: 1;
+}
+
+.news-proof b {
+  margin-top: 22px;
+  color: var(--cyan-400);
+  font-size: 15px;
+}
+
+.news-body {
+  background: var(--white);
+}
+
+.news-body-grid {
+  display: grid;
+  grid-template-columns: minmax(220px, 0.38fr) minmax(0, 1fr);
+  gap: 96px;
+  align-items: start;
+  max-width: 1080px;
+}
+
+.news-body-grid aside {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 5px;
+  border-top: 2px solid var(--signal-500);
+  padding-top: 22px;
+}
+
+.news-body-grid aside span {
+  margin-top: 18px;
+  color: var(--slate-600);
+  font-size: 12px;
+  font-weight: 720;
+  text-transform: uppercase;
+}
+
+.news-body-grid aside span:first-child {
+  margin-top: 0;
+}
+
+.news-body-grid aside strong {
+  color: var(--ink-800);
+  font-size: 16px;
+}
+
+.news-article-copy {
+  max-width: 730px;
+}
+
+.news-article-copy p {
+  margin: 0 0 36px;
+  color: var(--ink-800);
+  font-size: 32px;
+  line-height: 1.35;
+}
+
 .contact-grid {
   display: grid;
   grid-template-columns: minmax(360px, 0.84fr) minmax(420px, 1.16fr);
@@ -2173,6 +2460,47 @@ address {
   background: var(--ink-950);
   color: var(--white);
   padding: 72px 0 48px;
+}
+
+.footer-credibility {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  margin-bottom: 56px;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+  padding: 26px 0;
+}
+
+.footer-credibility > div {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.footer-credibility span {
+  color: rgba(255, 255, 255, 0.58);
+  font-size: 14px;
+}
+
+.footer-credibility strong {
+  color: var(--white);
+  font-size: 16px;
+}
+
+.footer-credibility nav {
+  display: flex;
+  align-items: center;
+  gap: 26px;
+}
+
+.site-footer .footer-credibility a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0;
+  font-size: 14px;
 }
 
 .footer-grid {
@@ -2835,8 +3163,22 @@ address {
   .contact-grid,
   .product-page-grid,
   .split-grid,
-  .demo-page-grid {
+  .demo-page-grid,
+  .news-hero-grid {
     grid-template-columns: 1fr;
+  }
+
+  .funding-announcement-grid {
+    grid-template-columns: minmax(240px, 0.62fr) minmax(0, 1.38fr);
+    gap: 44px;
+  }
+
+  .funding-copy h2 {
+    font-size: 40px;
+  }
+
+  .news-proof {
+    min-height: 260px;
   }
 
   .hero-grid {
@@ -3041,6 +3383,28 @@ address {
 
   .auth-page {
     padding-top: 92px;
+  }
+
+  .news-hero {
+    padding-top: 150px;
+  }
+
+  .funding-announcement-grid,
+  .news-body-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .funding-amount {
+    min-height: 300px;
+  }
+
+  .news-body-grid {
+    gap: 52px;
+  }
+
+  .footer-credibility {
+    align-items: flex-start;
+    flex-direction: column;
   }
 }
 
@@ -3286,6 +3650,58 @@ address {
 
   .auth-links {
     flex-direction: column;
+  }
+
+  .funding-amount {
+    min-height: 250px;
+    padding: 26px;
+  }
+
+  .funding-copy h2 {
+    font-size: 34px;
+  }
+
+  .funding-meta,
+  .funding-actions,
+  .footer-credibility > div,
+  .footer-credibility nav {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .funding-meta {
+    gap: 10px;
+  }
+
+  .funding-meta time {
+    min-height: 0;
+    border-left: 0;
+    padding-left: 0;
+  }
+
+  .funding-actions {
+    gap: 20px;
+  }
+
+  .funding-actions .text-link {
+    padding: 4px 0;
+  }
+
+  .news-hero h1 {
+    font-size: 44px;
+  }
+
+  .news-proof {
+    min-height: 240px;
+    padding: 26px;
+  }
+
+  .news-article-copy p {
+    font-size: 25px;
+  }
+
+  .footer-credibility nav {
+    gap: 14px;
   }
 }
 
