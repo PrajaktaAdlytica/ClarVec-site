@@ -3,6 +3,7 @@ import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import {
   Activity,
+  ArrowDown,
   ArrowRight,
   ArrowUpRight,
   Building2,
@@ -369,6 +370,94 @@ function ShootingStarsGrid() {
   );
 }
 
+const entrySignals = [
+  { label: 'CVE-2026-1842', detail: 'Exploit chatter', className: 'entry-signal-1' },
+  { label: '185.220.101.4', detail: 'Infrastructure', className: 'entry-signal-2' },
+  { label: 'Leaked identity', detail: 'Credential signal', className: 'entry-signal-3' },
+  { label: 'Vendor advisory', detail: 'Third-party risk', className: 'entry-signal-4' },
+];
+
+const entryOutcomes = [
+  { number: '01', name: 'Intel', detail: 'Relevant signal' },
+  { number: '02', name: 'Assets', detail: 'Exposed context' },
+  { number: '03', name: 'Tasks', detail: 'Owned action' },
+];
+
+function ClarVecEntry() {
+  return (
+    <section className="entry-hero" aria-labelledby="entry-title">
+      <div className="entry-grid" aria-hidden="true" />
+      <div className="entry-topline" aria-hidden="true">
+        <span>Signal resolution / live</span>
+        <span>Threat intelligence operations</span>
+        <span>Poland / European Union</span>
+      </div>
+
+      <div className="entry-layout">
+        <div className="entry-copy">
+          <p className="entry-kicker">ENTRY 00 / CLARVEC</p>
+          <h1 id="entry-title" className="entry-title">
+            <span>Noise has no</span>
+            <span className="entry-title-accent">direction.</span>
+          </h1>
+          <p className="entry-statement">
+            ClarVec gives every threat signal a clear path to the asset it affects and the
+            action it needs.
+          </p>
+          <a className="entry-button" href="#top">
+            Enter the response loop <ArrowDown size={18} />
+          </a>
+        </div>
+
+        <div className="entry-stage" aria-label="Threat signals resolving into ClarVec Intel, Assets, and Tasks">
+          <svg className="entry-routes" viewBox="0 0 760 620" role="presentation" aria-hidden="true">
+            <path className="entry-route entry-route-1" d="M48 108 C210 108 220 272 356 306" />
+            <path className="entry-route entry-route-2" d="M20 238 C184 238 238 296 356 306" />
+            <path className="entry-route entry-route-3" d="M46 390 C210 390 232 326 356 306" />
+            <path className="entry-route entry-route-4" d="M96 514 C242 514 252 344 356 306" />
+            <path className="entry-route entry-route-clear" d="M418 306 C500 306 526 132 704 132" />
+            <path className="entry-route entry-route-clear" d="M418 306 C530 306 548 306 724 306" />
+            <path className="entry-route entry-route-clear" d="M418 306 C500 306 526 480 704 480" />
+          </svg>
+
+          {entrySignals.map((signal) => (
+            <div className={`entry-signal ${signal.className}`} key={signal.label}>
+              <i aria-hidden="true" />
+              <span>
+                <strong>{signal.label}</strong>
+                <small>{signal.detail}</small>
+              </span>
+            </div>
+          ))}
+
+          <div className="entry-resolver">
+            <div className="entry-resolver-orbit" aria-hidden="true" />
+            <img src="/brand-assets/clarvec-mark.svg" alt="" />
+            <span>Context resolved</span>
+          </div>
+
+          <div className="entry-outcomes">
+            {entryOutcomes.map((outcome) => (
+              <div className="entry-outcome" key={outcome.name}>
+                <span>{outcome.number}</span>
+                <strong>{outcome.name}</strong>
+                <small>{outcome.detail}</small>
+              </div>
+            ))}
+          </div>
+        </div>
+      </div>
+
+      <div className="entry-footerline" aria-hidden="true">
+        <span>Sources connected</span>
+        <span>Company context retained</span>
+        <span>Ownership made visible</span>
+        <span>Scroll / 01</span>
+      </div>
+    </section>
+  );
+}
+
 function App() {
   const path = window.location.pathname;
   const pathParts = path.split('/').filter(Boolean);
@@ -409,6 +498,32 @@ function App() {
     if (reduceMotion) return;
 
     const ctx = gsap.context(() => {
+      if (document.querySelector('.entry-hero')) {
+        const entryTimeline = gsap.timeline({ defaults: { ease: 'power3.out' } });
+
+        entryTimeline
+          .from('.entry-topline', { opacity: 0, y: -12, duration: 0.55 })
+          .from('.entry-kicker', { opacity: 0, y: 18, duration: 0.48 }, '-=0.22')
+          .from('.entry-title > span', { opacity: 0, y: 44, duration: 0.78, stagger: 0.1 }, '-=0.16')
+          .from('.entry-statement, .entry-button', { opacity: 0, y: 24, duration: 0.6, stagger: 0.1 }, '-=0.38')
+          .from('.entry-resolver', { opacity: 0, scale: 0.76, duration: 0.7 }, '-=0.64')
+          .from('.entry-signal', { opacity: 0, x: -28, duration: 0.5, stagger: 0.08 }, '-=0.4')
+          .from('.entry-outcome', { opacity: 0, x: 24, duration: 0.5, stagger: 0.1 }, '-=0.36')
+          .from('.entry-footerline', { opacity: 0, y: 12, duration: 0.5 }, '-=0.24');
+
+        gsap.to('.entry-stage', {
+          y: 34,
+          opacity: 0.68,
+          ease: 'none',
+          scrollTrigger: {
+            trigger: '.entry-hero',
+            start: 'top top',
+            end: 'bottom top',
+            scrub: 0.6,
+          },
+        });
+      }
+
       gsap.utils.toArray<HTMLElement>('.reveal').forEach((section) => {
         gsap.fromTo(
           section,
@@ -543,7 +658,8 @@ function App() {
           <FundingAnnouncementPage />
         ) : (
           <>
-        <section id="top" className="hero section-band">
+            <ClarVecEntry />
+            <section id="top" className="hero section-band">
           <ShootingStarsGrid />
           <div className="container hero-grid">
             <div className="hero-copy reveal">
