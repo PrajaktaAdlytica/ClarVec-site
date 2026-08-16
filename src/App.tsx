@@ -1128,7 +1128,7 @@ function App() {
             </div>
             <div>
               <h3>Contact</h3>
-              <p>Ózd, Hungary</p>
+              <p>850 Main Boulevard, 3600 Ózd, Borsod-Abaúj-Zemplén (BZ), Hungary</p>
               <p>hello@clarvec.com</p>
             </div>
           </div>
