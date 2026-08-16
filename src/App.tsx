@@ -1005,9 +1005,9 @@ function App() {
               <address>
                 ClarVec sp. z o.o.
                 <br />
-                ul. Prosta 20, 00-850 Warszawa, Polska
+                850 Main Boulevard, 3600 Ózd, Borsod-Abaúj-Zemplén (BZ), Hungary
                 <br />
-                hello@clarvec.com · +48 22 307 42 18
+                hello@clarvec.com · 06 99 183 8817
               </address>
             </div>
             <form
@@ -1128,7 +1128,7 @@ function App() {
             </div>
             <div>
               <h3>Contact</h3>
-              <p>Warszawa, Polska</p>
+              <p>Ózd, Hungary</p>
               <p>hello@clarvec.com</p>
             </div>
           </div>
@@ -1329,7 +1329,10 @@ function SignInPage() {
             <a href="mailto:security@clarvec.com">Security contact</a>
           </div>
         </form>
-        <p className="auth-footer">ClarVec sp. z o.o. | ul. Prosta 20, 00-850 Warszawa, Polska</p>
+        <p className="auth-footer">
+          ClarVec sp. z o.o. | 850 Main Boulevard, 3600 Ózd, Borsod-Abaúj-Zemplén
+          (BZ), Hungary
+        </p>
       </div>
     </section>
   );
@@ -1366,9 +1369,9 @@ function RequestDemoPage({
           <address>
             ClarVec sp. z o.o.
             <br />
-            ul. Prosta 20, 00-850 Warszawa, Polska
+            850 Main Boulevard, 3600 Ózd, Borsod-Abaúj-Zemplén (BZ), Hungary
             <br />
-            hello@clarvec.com · +48 22 307 42 18
+            hello@clarvec.com · 06 99 183 8817
           </address>
         </div>
         <form
