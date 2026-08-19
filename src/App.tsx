@@ -1005,9 +1005,15 @@ function App() {
               <address>
                 ClarVec sp. z o.o.
                 <br />
-                850 Main Boulevard, 3600 Ózd, Borsod-Abaúj-Zemplén (BZ), Hungary
+                3477 Center Run
                 <br />
-                hello@clarvec.com · 06 99 183 8817
+                Albuquerque, NM 87108
+                <br />
+                United States
+                <br />
+                Lat: 35.0884, Lng: -106.6495
+                <br />
+                hello@clarvec.com · (505) 876-5227
               </address>
             </div>
             <form
@@ -1128,7 +1134,10 @@ function App() {
             </div>
             <div>
               <h3>Contact</h3>
-              <p>850 Main Boulevard, 3600 Ózd, Borsod-Abaúj-Zemplén (BZ), Hungary</p>
+              <p>
+                3477 Center Run, Albuquerque, NM 87108, United States
+                <br />Lat: 35.0884, Lng: -106.6495
+              </p>
               <p>hello@clarvec.com</p>
             </div>
           </div>
@@ -1330,8 +1339,7 @@ function SignInPage() {
           </div>
         </form>
         <p className="auth-footer">
-          ClarVec sp. z o.o. | 850 Main Boulevard, 3600 Ózd, Borsod-Abaúj-Zemplén
-          (BZ), Hungary
+          ClarVec sp. z o.o. | 3477 Center Run, Albuquerque, NM 87108, United States | Lat: 35.0884, Lng: -106.6495
         </p>
       </div>
     </section>
@@ -1369,9 +1377,15 @@ function RequestDemoPage({
           <address>
             ClarVec sp. z o.o.
             <br />
-            850 Main Boulevard, 3600 Ózd, Borsod-Abaúj-Zemplén (BZ), Hungary
+            3477 Center Run
             <br />
-            hello@clarvec.com · 06 99 183 8817
+            Albuquerque, NM 87108
+            <br />
+            United States
+            <br />
+            Lat: 35.0884, Lng: -106.6495
+            <br />
+            hello@clarvec.com · (505) 876-5227
           </address>
         </div>
         <form
