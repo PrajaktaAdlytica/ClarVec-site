@@ -475,10 +475,10 @@ function App() {
 
   useLayoutEffect(() => {
     const title = isFundingPage
-      ? 'RiskNerve secures $600K in funding from Dlabs | RiskNerve'
+      ? 'RiskNerve secures $600K in funding from Odra Venture | RiskNerve'
       : 'RiskNerve | Threat intelligence made actionable';
     const description = isFundingPage
-      ? 'RiskNerve has secured $600K in funding from Dlabs. Announcement dated Nov 7, 2025.'
+      ? 'RiskNerve has secured $600K in funding from Odra Venture. Announcement dated Nov 7, 2025.'
       : 'RiskNerve turns noisy threat intelligence into clear asset context and prioritized security actions for EU security teams and MSSPs.';
 
     document.title = title;
@@ -953,7 +953,7 @@ function App() {
         <section className="funding-announcement section-band reveal" aria-labelledby="funding-title">
           <div className="container funding-announcement-grid">
             <div className="funding-amount" aria-label="$600K in funding">
-              <span>Backed by Dlabs</span>
+              <span>Backed by Odra Venture</span>
               <strong>$600K</strong>
               <small>in funding</small>
             </div>
@@ -963,20 +963,20 @@ function App() {
                 <time dateTime="2025-11-07">Nov 7, 2025</time>
               </div>
               <h2 id="funding-title">
-                <a href="/news/funding-announcement">RiskNerve secures $600K in funding from Dlabs.</a>
+                <a href="/news/funding-announcement">RiskNerve secures $600K in funding from Odra Venture.</a>
               </h2>
               <p>
-                RiskNerve is part of Dlabs’ global portfolio of companies building threat intelligence for
-                complex operating environments.
+                RiskNerve is backed by Odra Venture as it builds threat intelligence for complex operating
+                environments.
               </p>
               <div className="funding-actions">
                 <a
                   className="button"
-                  href="https://d-labs-site.vercel.app/companies"
+                  href="https://odraventure.com"
                   target="_blank"
                   rel="noreferrer noopener"
                 >
-                  View Dlabs portfolio <ArrowUpRight size={18} />
+                  Visit Odra Venture <ArrowUpRight size={18} />
                 </a>
                 <a className="text-link" href="/news/funding-announcement">
                   Read announcement <ArrowRight size={17} />
@@ -1063,16 +1063,16 @@ function App() {
         <footer className="site-footer">
           <div className="container footer-credibility" aria-label="RiskNerve funding and company profiles">
             <div>
-              <span>Backed by Dlabs</span>
+              <span>Backed by Odra Venture</span>
               <strong>$600K funding</strong>
             </div>
             <nav aria-label="Company credibility links">
               <a
-                href="https://d-labs-site.vercel.app/companies"
+                href="https://odraventure.com"
                 target="_blank"
                 rel="noreferrer noopener"
               >
-                Dlabs portfolio <ArrowUpRight size={14} />
+                Odra Venture <ArrowUpRight size={14} />
               </a>
               <a
                 href="https://www.linkedin.com/company/risknerve/"
@@ -1158,15 +1158,15 @@ function FundingAnnouncementPage() {
               <CalendarDays size={17} />
               <time dateTime="2025-11-07">Nov 7, 2025</time>
             </div>
-            <h1>RiskNerve secures $600K in funding from Dlabs.</h1>
+            <h1>RiskNerve secures $600K in funding from Odra Venture.</h1>
             <p className="hero-text">
-              RiskNerve has secured $600K in funding from Dlabs.
+              RiskNerve has secured $600K in funding from Odra Venture.
             </p>
           </div>
           <div className="news-proof reveal" aria-label="Funding record">
             <Newspaper size={28} />
             <span>Backed by</span>
-            <strong>Dlabs</strong>
+            <strong>Odra Venture</strong>
             <b>$600K funding</b>
           </div>
         </div>
@@ -1180,22 +1180,22 @@ function FundingAnnouncementPage() {
             <span>Sector</span>
             <strong>Threat intelligence</strong>
             <span>Investor</span>
-            <strong>Dlabs</strong>
+            <strong>Odra Venture</strong>
             <span>Announcement date</span>
             <strong>Nov 7, 2025</strong>
           </aside>
           <div className="news-article-copy">
             <p>
-              RiskNerve is part of Dlabs’ global portfolio of companies building threat intelligence for
-              complex operating environments.
+              RiskNerve is backed by Odra Venture as it builds threat intelligence for complex operating
+              environments.
             </p>
             <a
               className="button"
-              href="https://d-labs-site.vercel.app/companies"
+              href="https://odraventure.com"
               target="_blank"
               rel="noreferrer noopener"
             >
-              View Dlabs portfolio <ArrowUpRight size={18} />
+              Visit Odra Venture <ArrowUpRight size={18} />
             </a>
           </div>
         </div>
