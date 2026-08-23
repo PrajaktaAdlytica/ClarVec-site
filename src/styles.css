@@ -197,7 +197,7 @@ img {
 }
 
 .logo-link img {
-  width: 156px;
+  width: 178px;
   height: auto;
 }
 
@@ -868,7 +868,6 @@ img {
 
 .entry-resolver img {
   width: 58px;
-  filter: brightness(0) invert(1);
 }
 
 .entry-resolver > span {
@@ -2906,7 +2905,7 @@ address {
 }
 
 .site-footer img {
-  width: 156px;
+  width: 178px;
 }
 
 .site-footer p,
@@ -3666,7 +3665,7 @@ address {
   }
 
   .logo-link img {
-    width: 136px;
+    width: 154px;
   }
 
   .nav-links {
@@ -3883,7 +3882,7 @@ address {
   }
 
   .logo-link img {
-    width: 118px;
+    width: 136px;
   }
 
   .menu-button {

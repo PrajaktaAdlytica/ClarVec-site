@@ -53,7 +53,7 @@ const products: Record<
 > = {
   intel: {
     label: 'Intel',
-    eyebrow: 'ClarVec Intel',
+    eyebrow: 'RiskNerve Intel',
     title: 'Filter threat noise into company-specific signal.',
     copy:
       'Normalize CVEs, exploit chatter, dark web mentions, vendor advisories, and open-source intelligence into one analyst-ready stream.',
@@ -70,7 +70,7 @@ const products: Record<
   },
   assets: {
     label: 'Assets',
-    eyebrow: 'ClarVec Assets',
+    eyebrow: 'RiskNerve Assets',
     title: 'Map every threat to exposed assets and ownership.',
     copy:
       'Connect threat intelligence to internet-facing assets, cloud services, suppliers, subsidiaries, and business-critical systems.',
@@ -87,7 +87,7 @@ const products: Record<
   },
   tasks: {
     label: 'Tasks',
-    eyebrow: 'ClarVec Tasks',
+    eyebrow: 'RiskNerve Tasks',
     title: 'Turn risk context into clear work your team can finish.',
     copy:
       'Create assigned remediation tasks, NIS2-ready evidence, client notes, and executive reporting from the same source of truth.',
@@ -106,19 +106,19 @@ const products: Record<
 
 const navProducts = [
   {
-    name: 'ClarVec Intel',
+    name: 'RiskNerve Intel',
     copy: 'Resolve noisy indicators into company-specific threat signal.',
     href: '/products/intel',
     icon: Activity,
   },
   {
-    name: 'ClarVec Assets',
+    name: 'RiskNerve Assets',
     copy: 'Map threats to exposed services, owners, suppliers, and entities.',
     href: '/products/assets',
     icon: Network,
   },
   {
-    name: 'ClarVec Tasks',
+    name: 'RiskNerve Tasks',
     copy: 'Route action, evidence, and reporting into one response loop.',
     href: '/products/tasks',
     icon: TicketCheck,
@@ -210,7 +210,7 @@ const stats = [
 const testimonials = [
   {
     quote:
-      'ClarVec makes the difference between receiving another feed and knowing which client asset is actually exposed. That is the workflow our analysts needed.',
+      'RiskNerve makes the difference between receiving another feed and knowing which client asset is actually exposed. That is the workflow our analysts needed.',
     person: 'Marta Lewandowska',
     role: 'SOC Manager, BalticSec Operations',
     label: 'MSSP triage',
@@ -226,7 +226,7 @@ const testimonials = [
   },
   {
     quote:
-      'For NIS2 preparation, ClarVec gave our team a cleaner trail of decisions, ownership, and remediation status. It feels designed for operators.',
+      'For NIS2 preparation, RiskNerve gave our team a cleaner trail of decisions, ownership, and remediation status. It feels designed for operators.',
     person: 'Agnieszka Nowak',
     role: 'Cyber Risk Lead, Vistula Financial Group',
     label: 'Operational evidence',
@@ -283,7 +283,7 @@ const productPages: Record<
     proof: 'Threat signal operations',
     hero: 'Turn raw intelligence into company-specific signal.',
     intro:
-      'ClarVec Intel helps analysts separate exploitable, relevant threats from broad-feed noise by correlating CVEs, advisories, actor activity, leaked credentials, and open-source reporting against the company context.',
+      'RiskNerve Intel helps analysts separate exploitable, relevant threats from broad-feed noise by correlating CVEs, advisories, actor activity, leaked credentials, and open-source reporting against the company context.',
     outcomes: [
       ['Exploit relevance', 'See whether a CVE is actively targeted, relevant to exposed technology, and worth analyst attention.'],
       ['Noise suppression', 'Deduplicate indicators, scanner artifacts, repeated reports, and low-confidence chatter before review.'],
@@ -301,7 +301,7 @@ const productPages: Record<
     proof: 'External exposure graph',
     hero: 'Map threats to exposed assets, owners, and suppliers.',
     intro:
-      'ClarVec Assets gives teams a living map of internet-facing services, cloud edges, subsidiaries, vendor dependencies, and business owners so threat findings can be reviewed in the right context.',
+      'RiskNerve Assets gives teams a living map of internet-facing services, cloud edges, subsidiaries, vendor dependencies, and business owners so threat findings can be reviewed in the right context.',
     outcomes: [
       ['Attack surface clarity', 'Track exposed domains, IPs, SaaS edges, cloud services, and forgotten infrastructure.'],
       ['Ownership mapping', 'Connect assets to internal teams, suppliers, subsidiaries, client groups, and service owners.'],
@@ -319,7 +319,7 @@ const productPages: Record<
     proof: 'Response and evidence loop',
     hero: 'Turn threat context into assigned work and evidence.',
     intro:
-      'ClarVec Tasks turns prioritized findings into clear remediation work with owners, dates, client notes, NIS2-ready evidence, and executive status so investigations do not stall after analysis.',
+      'RiskNerve Tasks turns prioritized findings into clear remediation work with owners, dates, client notes, NIS2-ready evidence, and executive status so investigations do not stall after analysis.',
     outcomes: [
       ['Action routing', 'Create owner-ready tasks with severity, source evidence, affected assets, and recommended next steps.'],
       ['Evidence trail', 'Capture decisions, notifications, remediation status, and attachments for NIS2 and internal reviews.'],
@@ -383,7 +383,7 @@ const entryOutcomes = [
   { number: '03', name: 'Tasks', detail: 'Owned action' },
 ];
 
-function ClarVecEntry() {
+function RiskNerveEntry() {
   return (
     <section className="entry-hero" aria-labelledby="entry-title">
       <div className="entry-grid" aria-hidden="true" />
@@ -395,13 +395,13 @@ function ClarVecEntry() {
 
       <div className="entry-layout">
         <div className="entry-copy">
-          <p className="entry-kicker">ENTRY 00 / CLARVEC</p>
+          <p className="entry-kicker">ENTRY 00 / RISKNERVE</p>
           <h1 id="entry-title" className="entry-title">
             <span>Noise has no</span>
             <span className="entry-title-accent">direction.</span>
           </h1>
           <p className="entry-statement">
-            ClarVec gives every threat signal a clear path to the asset it affects and the
+            RiskNerve gives every threat signal a clear path to the asset it affects and the
             action it needs.
           </p>
           <a className="entry-button" href="#top">
@@ -409,7 +409,7 @@ function ClarVecEntry() {
           </a>
         </div>
 
-        <div className="entry-stage" aria-label="Threat signals resolving into ClarVec Intel, Assets, and Tasks">
+        <div className="entry-stage" aria-label="Threat signals resolving into RiskNerve Intel, Assets, and Tasks">
           <svg className="entry-routes" viewBox="0 0 760 620" role="presentation" aria-hidden="true">
             <path className="entry-route entry-route-1" d="M48 108 C210 108 220 272 356 306" />
             <path className="entry-route entry-route-2" d="M20 238 C184 238 238 296 356 306" />
@@ -432,7 +432,7 @@ function ClarVecEntry() {
 
           <div className="entry-resolver">
             <div className="entry-resolver-orbit" aria-hidden="true" />
-            <img src="/brand-assets/clarvec-mark.svg" alt="" />
+            <img src="/brand-assets/risknerve-mark.svg" alt="" />
             <span>Context resolved</span>
           </div>
 
@@ -475,11 +475,11 @@ function App() {
 
   useLayoutEffect(() => {
     const title = isFundingPage
-      ? 'ClarVec secures $600K in funding from Dlabs | ClarVec'
-      : 'ClarVec | Threat intelligence made clear';
+      ? 'RiskNerve secures $600K in funding from Dlabs | RiskNerve'
+      : 'RiskNerve | Threat intelligence made actionable';
     const description = isFundingPage
-      ? 'ClarVec has secured $600K in funding from Dlabs. Announcement dated Nov 7, 2025.'
-      : 'ClarVec turns noisy threat intelligence into clear asset context and prioritized security actions for EU security teams and MSSPs.';
+      ? 'RiskNerve has secured $600K in funding from Dlabs. Announcement dated Nov 7, 2025.'
+      : 'RiskNerve turns noisy threat intelligence into clear asset context and prioritized security actions for EU security teams and MSSPs.';
 
     document.title = title;
     document.querySelector('meta[name="description"]')?.setAttribute('content', description);
@@ -489,7 +489,7 @@ function App() {
       .querySelector('link[rel="canonical"]')
       ?.setAttribute(
         'href',
-        isFundingPage ? 'https://clarvec.com/news/funding-announcement' : 'https://clarvec.com/',
+        isFundingPage ? 'https://risknerve.com/news/funding-announcement' : 'https://risknerve.com/',
       );
   }, [isFundingPage]);
 
@@ -593,15 +593,15 @@ function App() {
       </a>
       <header className="site-header">
         <nav className="nav-shell" aria-label="Primary navigation">
-          <a className="logo-link" href="/" aria-label="ClarVec home">
-            <img src="/brand-assets/clarvec-logo.svg" alt="ClarVec" />
+          <a className="logo-link" href="/" aria-label="RiskNerve home">
+            <img src="/brand-assets/risknerve-logo.svg" alt="RiskNerve" />
           </a>
           <div className="nav-links" data-open={menuOpen}>
             <details className="product-menu">
               <summary>
                 Products <ChevronDown size={15} />
               </summary>
-              <div className="mega-menu" aria-label="ClarVec products">
+              <div className="mega-menu" aria-label="RiskNerve products">
                 <div className="mega-intro">
                   <p className="eyebrow">PLATFORM</p>
                   <h2>Three products, one clear operating loop.</h2>
@@ -658,7 +658,7 @@ function App() {
           <FundingAnnouncementPage />
         ) : (
           <>
-            <ClarVecEntry />
+            <RiskNerveEntry />
             <section id="top" className="hero section-band">
           <ShootingStarsGrid />
           <div className="container hero-grid">
@@ -669,7 +669,7 @@ function App() {
                 <span className="hero-highlight">security actions.</span>
               </h1>
               <p className="hero-text">
-                ClarVec helps security teams and MSSPs identify which threats matter, which
+                RiskNerve helps security teams and MSSPs identify which threats matter, which
                 assets are exposed, and what to do next.
               </p>
               <div className="hero-actions">
@@ -680,7 +680,7 @@ function App() {
                   Explore platform
                 </a>
               </div>
-              <div className="hero-proof" aria-label="ClarVec platform coverage">
+              <div className="hero-proof" aria-label="RiskNerve platform coverage">
                 <span>
                   <CheckCircle2 size={17} /> Intel
                 </span>
@@ -725,13 +725,13 @@ function App() {
               <p className="eyebrow">THREE PRODUCTS, ONE RESPONSE LOOP</p>
               <h2>From signal to exposed asset to finished task.</h2>
               <p>
-                ClarVec keeps the analyst path visible: why a threat matters, where it touches
+                RiskNerve keeps the analyst path visible: why a threat matters, where it touches
                 the company, and who owns the fix.
               </p>
             </div>
             <div className="product-layout reveal">
               <div className="product-copy">
-                <div className="tab-list" role="tablist" aria-label="ClarVec products">
+                <div className="tab-list" role="tablist" aria-label="RiskNerve products">
                   {(Object.keys(products) as ProductKey[]).map((key) => (
                     <button
                       key={key}
@@ -793,7 +793,7 @@ function App() {
         <section className="workflow section-band reveal">
           <div className="container">
             <div className="section-heading">
-              <p className="eyebrow">HOW CLARVEC WORKS</p>
+              <p className="eyebrow">HOW RISKNERVE WORKS</p>
               <h2>A clean operating model for noisy intelligence.</h2>
             </div>
             <div className="workflow-rail">
@@ -832,7 +832,7 @@ function App() {
               <p className="eyebrow">INTEGRATIONS</p>
               <h2>Connect intelligence to the systems your team already trusts.</h2>
               <p>
-                ClarVec is built to sit between threat sources, asset systems, ticketing, and
+                RiskNerve is built to sit between threat sources, asset systems, ticketing, and
                 reporting. It makes the handoff visible instead of asking analysts to rebuild it
                 manually.
               </p>
@@ -842,8 +842,8 @@ function App() {
             </div>
             <div className="integration-orbit reveal" aria-label="Integration map">
               <div className="orbit-core">
-                <img src="/brand-assets/clarvec-mark.svg" alt="" />
-                <span>ClarVec</span>
+                <img src="/brand-assets/risknerve-mark.svg" alt="" />
+                <span>RiskNerve</span>
               </div>
               {integrations.map(({ name, icon: Icon }, index) => (
                 <div className={`integration-node node-${index + 1}`} key={name}>
@@ -880,7 +880,7 @@ function App() {
               <p className="eyebrow">CUSTOMER STORIES</p>
               <h2>Built around practical operator language.</h2>
               <p>
-                The first ClarVec story should sound like a security team explaining what got
+                The first RiskNerve story should sound like a security team explaining what got
                 easier, not a vendor inventing magic.
               </p>
               <div className="carousel-controls">
@@ -963,10 +963,10 @@ function App() {
                 <time dateTime="2025-11-07">Nov 7, 2025</time>
               </div>
               <h2 id="funding-title">
-                <a href="/news/funding-announcement">ClarVec secures $600K in funding from Dlabs.</a>
+                <a href="/news/funding-announcement">RiskNerve secures $600K in funding from Dlabs.</a>
               </h2>
               <p>
-                ClarVec is part of Dlabs’ global portfolio of companies building threat intelligence for
+                RiskNerve is part of Dlabs’ global portfolio of companies building threat intelligence for
                 complex operating environments.
               </p>
               <div className="funding-actions">
@@ -1003,7 +1003,7 @@ function App() {
                 </li>
               </ul>
               <address>
-                ClarVec sp. z o.o.
+                RiskNerve
                 <br />
                 3477 Center Run
                 <br />
@@ -1013,7 +1013,7 @@ function App() {
                 <br />
                 Lat: 35.0884, Lng: -106.6495
                 <br />
-                hello@clarvec.com · (505) 876-5227
+                hello@risknerve.com · (505) 876-5227
               </address>
             </div>
             <form
@@ -1036,7 +1036,7 @@ function App() {
                 <input name="company" placeholder="Company name" required />
               </label>
               <label>
-                What should ClarVec help with?
+                What should RiskNerve help with?
                 <select name="interest" defaultValue="asset-priority">
                   <option value="asset-priority">Prioritize exposed assets</option>
                   <option value="noise">Reduce threat intel noise</option>
@@ -1061,7 +1061,7 @@ function App() {
 
       {!isSignInPage && (
         <footer className="site-footer">
-          <div className="container footer-credibility" aria-label="ClarVec funding and company profiles">
+          <div className="container footer-credibility" aria-label="RiskNerve funding and company profiles">
             <div>
               <span>Backed by Dlabs</span>
               <strong>$600K funding</strong>
@@ -1075,14 +1075,14 @@ function App() {
                 Dlabs portfolio <ArrowUpRight size={14} />
               </a>
               <a
-                href="https://www.linkedin.com/company/clarvec/"
+                href="https://www.linkedin.com/company/risknerve/"
                 target="_blank"
                 rel="noreferrer noopener"
               >
                 LinkedIn <ArrowUpRight size={14} />
               </a>
               <a
-                href="https://www.crunchbase.com/organization/clarvec"
+                href="https://www.crunchbase.com/organization/risknerve"
                 target="_blank"
                 rel="noreferrer noopener"
               >
@@ -1092,38 +1092,38 @@ function App() {
           </div>
           <div className="container footer-grid">
             <div>
-              <img src="/brand-assets/clarvec-logo-dark.svg" alt="ClarVec" />
+              <img src="/brand-assets/risknerve-logo-dark.svg" alt="RiskNerve" />
               <p>Threat intelligence made clear, mapped to assets, and turned into action.</p>
-              <div className="social-links" aria-label="ClarVec social links">
+              <div className="social-links" aria-label="RiskNerve social links">
                 <a
-                  href="https://www.linkedin.com/company/clarvec/"
+                  href="https://www.linkedin.com/company/risknerve/"
                   target="_blank"
                   rel="noreferrer noopener"
-                  aria-label="ClarVec on LinkedIn"
+                  aria-label="RiskNerve on LinkedIn"
                 >
                   <span>in</span>
                 </a>
                 <a
-                  href="https://x.com/clarvec"
+                  href="https://x.com/risknerve"
                   target="_blank"
                   rel="noreferrer noopener"
-                  aria-label="ClarVec on X"
+                  aria-label="RiskNerve on X"
                 >
                   <span>X</span>
                 </a>
-                <a href="mailto:hello@clarvec.com" aria-label="Email ClarVec">
+                <a href="mailto:hello@risknerve.com" aria-label="Email RiskNerve">
                   <Mail size={18} />
                 </a>
-                <a href="/request-demo" aria-label="ClarVec community">
+                <a href="/request-demo" aria-label="RiskNerve community">
                   <MessageCircle size={18} />
                 </a>
               </div>
             </div>
             <div>
               <h3>Platform</h3>
-              <a href="/products/intel">ClarVec Intel</a>
-              <a href="/products/assets">ClarVec Assets</a>
-              <a href="/products/tasks">ClarVec Tasks</a>
+              <a href="/products/intel">RiskNerve Intel</a>
+              <a href="/products/assets">RiskNerve Assets</a>
+              <a href="/products/tasks">RiskNerve Tasks</a>
             </div>
             <div>
               <h3>Company</h3>
@@ -1138,7 +1138,7 @@ function App() {
                 3477 Center Run, Albuquerque, NM 87108, United States
                 <br />Lat: 35.0884, Lng: -106.6495
               </p>
-              <p>hello@clarvec.com</p>
+              <p>hello@risknerve.com</p>
             </div>
           </div>
         </footer>
@@ -1158,9 +1158,9 @@ function FundingAnnouncementPage() {
               <CalendarDays size={17} />
               <time dateTime="2025-11-07">Nov 7, 2025</time>
             </div>
-            <h1>ClarVec secures $600K in funding from Dlabs.</h1>
+            <h1>RiskNerve secures $600K in funding from Dlabs.</h1>
             <p className="hero-text">
-              ClarVec has secured $600K in funding from Dlabs.
+              RiskNerve has secured $600K in funding from Dlabs.
             </p>
           </div>
           <div className="news-proof reveal" aria-label="Funding record">
@@ -1176,7 +1176,7 @@ function FundingAnnouncementPage() {
         <div className="container news-body-grid">
           <aside>
             <span>Company</span>
-            <strong>ClarVec</strong>
+            <strong>RiskNerve</strong>
             <span>Sector</span>
             <strong>Threat intelligence</strong>
             <span>Investor</span>
@@ -1186,7 +1186,7 @@ function FundingAnnouncementPage() {
           </aside>
           <div className="news-article-copy">
             <p>
-              ClarVec is part of Dlabs’ global portfolio of companies building threat intelligence for
+              RiskNerve is part of Dlabs’ global portfolio of companies building threat intelligence for
               complex operating environments.
             </p>
             <a
@@ -1266,7 +1266,7 @@ function ProductPage({ activeKey }: { activeKey: ProductKey }) {
             <p className="eyebrow">OPERATING FLOW</p>
             <h2>Built for the way analysts actually move from signal to action.</h2>
             <p>
-              Each product keeps the same ClarVec discipline: preserve source context, connect it
+              Each product keeps the same RiskNerve discipline: preserve source context, connect it
               to the company, and make the next decision visible.
             </p>
           </div>
@@ -1310,11 +1310,11 @@ function SignInPage() {
       <div className="auth-lines" aria-hidden="true" />
       <div className="container auth-shell">
         <a className="auth-brand" href="/">
-          <img src="/brand-assets/clarvec-logo-dark.svg" alt="ClarVec" />
+          <img src="/brand-assets/risknerve-logo-dark.svg" alt="RiskNerve" />
         </a>
         <form className="auth-card">
           <p className="eyebrow">PRIVATE BETA</p>
-          <h1>Sign in to ClarVec</h1>
+          <h1>Sign in to RiskNerve</h1>
           <p>Access your threat signal workspace, asset graph, response tasks, and evidence trail.</p>
           <div className="auth-providers" aria-label="Single sign-on options">
             <button type="button">Google</button>
@@ -1335,11 +1335,11 @@ function SignInPage() {
           </button>
           <div className="auth-links">
             <a href="/request-demo">Request access</a>
-            <a href="mailto:security@clarvec.com">Security contact</a>
+            <a href="mailto:security@risknerve.com">Security contact</a>
           </div>
         </form>
         <p className="auth-footer">
-          ClarVec sp. z o.o. | 3477 Center Run, Albuquerque, NM 87108, United States | Lat: 35.0884, Lng: -106.6495
+          RiskNerve | 3477 Center Run, Albuquerque, NM 87108, United States | Lat: 35.0884, Lng: -106.6495
         </p>
       </div>
     </section>
@@ -1360,7 +1360,7 @@ function RequestDemoPage({
           <p className="eyebrow">REQUEST DEMO</p>
           <h1>Show us your threat and asset workflow. We will map the first response loop.</h1>
           <p>
-            A ClarVec walkthrough is focused on your environment: threat sources, exposed assets,
+            A RiskNerve walkthrough is focused on your environment: threat sources, exposed assets,
             ownership, MSSP handoffs, and NIS2 evidence needs.
           </p>
           <ul className="contact-points light">
@@ -1375,7 +1375,7 @@ function RequestDemoPage({
             </li>
           </ul>
           <address>
-            ClarVec sp. z o.o.
+            RiskNerve
             <br />
             3477 Center Run
             <br />
@@ -1385,7 +1385,7 @@ function RequestDemoPage({
             <br />
             Lat: 35.0884, Lng: -106.6495
             <br />
-            hello@clarvec.com · (505) 876-5227
+            hello@risknerve.com · (505) 876-5227
           </address>
         </div>
         <form
@@ -1416,7 +1416,7 @@ function RequestDemoPage({
             </select>
           </label>
           <label>
-            What should ClarVec help with?
+            What should RiskNerve help with?
             <select name="interest" defaultValue="asset-priority">
               <option value="asset-priority">Prioritize exposed assets</option>
               <option value="noise">Reduce threat intel noise</option>
@@ -1440,12 +1440,12 @@ function RequestDemoPage({
 
 function HeroConsole() {
   return (
-    <div className="hero-visual reveal" aria-label="ClarVec product workflow preview">
+    <div className="hero-visual reveal" aria-label="RiskNerve product workflow preview">
       <div className="console-top">
         <span />
         <span />
         <span />
-        <strong>ClarVec Operations View</strong>
+        <strong>RiskNerve Operations View</strong>
       </div>
       <div className="console-grid">
         <div className="signal-panel">
@@ -1495,7 +1495,7 @@ function ProductScreen({
   return (
     <div className="product-screen" aria-label={`${product.eyebrow} screenshot`}>
       <div className="screen-sidebar">
-        <img src="/brand-assets/clarvec-mark.svg" alt="" />
+        <img src="/brand-assets/risknerve-mark.svg" alt="" />
         <span />
         <span />
         <span />

@@ -1,0 +1,12 @@
+<svg width="560" height="128" viewBox="0 0 560 128" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">RiskNerve logo</title>
+  <desc id="desc">RiskNerve wordmark with the Offset Frame mark.</desc>
+  <g stroke-width="10" stroke-linecap="square" stroke-linejoin="miter">
+    <path d="M57 22H22V54" stroke="#071311"/>
+    <path d="M76 30H108V68" stroke="#10BFA3"/>
+    <path d="M108 82V106H68" stroke="#071311"/>
+    <path d="M57 98H22V65" stroke="#10BFA3"/>
+  </g>
+  <path d="M64 58L71 65L64 72L57 65Z" fill="#33C7E8"/>
+  <text x="140" y="83" fill="#071311" font-family="Inter, Geist, Arial, sans-serif" font-size="58" font-weight="750" letter-spacing="0">RiskNerve</text>
+</svg>

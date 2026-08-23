@@ -1,0 +1,11 @@
+<svg width="128" height="128" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">RiskNerve mark</title>
+  <desc id="desc">An asymmetric frame converging on a clear decision point.</desc>
+  <g stroke-width="10" stroke-linecap="square" stroke-linejoin="miter">
+    <path d="M57 22H22V54" stroke="#FFFFFF"/>
+    <path d="M76 30H108V68" stroke="#10BFA3"/>
+    <path d="M108 82V106H68" stroke="#FFFFFF"/>
+    <path d="M57 98H22V65" stroke="#10BFA3"/>
+  </g>
+  <path d="M64 58L71 65L64 72L57 65Z" fill="#33C7E8"/>
+</svg>
